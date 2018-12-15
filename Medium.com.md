@@ -1,2 +1,2 @@
 You can find an article on Medium.com, describing this integratin bewtween Eclipse Kura and Oracle IoT C.S.
-here: 
+here: [Article on Medium.com](https://medium.com/@luigi.saetta/eclipse-kura-oracle-iot-cloud-integration-fc30471d6a7e)
