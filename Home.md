@@ -1,4 +1,4 @@
-Welcome to the kuragateway2019 wiki!
+Welcome to the KuraGateway2019 wiki!
 
 Dicembre 2018: first upoad of the code
 
