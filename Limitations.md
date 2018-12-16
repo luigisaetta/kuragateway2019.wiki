@@ -1,5 +1,5 @@
 In this page I want to try to describe what I think are currently limitations of the project.
-Obviously, there are limits. Some have been decided by me, for example to simplify and have a working version
+Obviously, there are limits. Some have been decided by me (by Design), for example to simplify and have a working version
 quicker. Others are results of the implementation.
 
 1. All the msgs must be received by Kura using MQTT protocol. Devices must use MQTT;
