@@ -13,5 +13,6 @@ always in Kura
 * Modify the method createParser() in MessageParserFactory
 * Modify the method recognizeMsg in MessageParserFactory
 * Modify the method dump() in MessageDumper
+* Modify downloadMessageModel() in OracleIoTBaseClient
 
    
