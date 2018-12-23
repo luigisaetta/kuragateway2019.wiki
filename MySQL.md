@@ -6,5 +6,5 @@ Access it through Java MySQL Connector, whose jars are bundled inside the OSGi b
 
 Message are stored inside MESSAGES table in "kura" (this is the name!) DB.  
 
-I have moved the write in DB in a separate bundle, in order to reduce the time needed to send a message to IoT.
+(23/12/2018): I have moved the write in DB in a separate bundle, in order to reduce the time needed to send a message to IoT.
 On average time gone from 40 msec to 2 msec. Huge.
